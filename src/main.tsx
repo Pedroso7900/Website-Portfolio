@@ -35,7 +35,57 @@ function Git() {
     </svg>
   );
 }
-function Art({ music }) {
+function Art({ repo }: { repo: string }) {
+  if (repo === "RPI")
+    return (
+      <svg className="art" viewBox="0 0 500 210" aria-hidden="true">
+        {[40, 56, 42, 73, 86, 69, 95, 112, 100, 130].map((h, i) => (
+          <rect
+            key={i}
+            x={94 + i * 32}
+            y={180 - h}
+            width="23"
+            height={h}
+            rx="4"
+            fill="#b6efdf"
+            opacity={0.18 + i * 0.05}
+          />
+        ))}
+        <path
+          d="M104 122 L136 106 168 120 200 89 232 76 264 93 296 67 328 50 360 62 392 32"
+          stroke="#c4ffee"
+          fill="none"
+          strokeWidth="3"
+        />
+      </svg>
+    );
+  if (repo === "gerador-de-contratos")
+    return (
+      <svg className="art" viewBox="0 0 500 210" aria-hidden="true">
+        {[-13, 0, 13].map((angle) => (
+          <g
+            key={angle}
+            transform={`rotate(${angle} 250 200)`}
+            stroke="#efdbc1"
+          >
+            <rect
+              x="194"
+              y="30"
+              width="112"
+              height="150"
+              rx="9"
+              fill="#413832"
+            />
+            <path
+              d="M212 57h40 M212 80h76 M212 92h76 M212 104h50 M212 152h76 M236 150q38 -55 18 -16t19 0"
+              fill="none"
+              strokeWidth="2"
+            />
+          </g>
+        ))}
+      </svg>
+    );
+  const music = repo === "maestrohubProject";
   return (
     <svg className="art" viewBox="0 0 500 210" aria-hidden="true">
       {music
@@ -262,7 +312,7 @@ function App() {
                   dialog.current?.showModal();
                 }}
               >
-                <Art music={i} />
+                <Art repo={projects[i][1]} />
                 <div className="row">
                   {name}
                   <ArrowUpRight />

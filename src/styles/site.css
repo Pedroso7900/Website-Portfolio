@@ -510,3 +510,16 @@ footer .actions {
     width: 44px;
   }
 }
+#RPI .art {
+  background: radial-gradient(ellipse at bottom, #32574f, #102028);
+}
+#gerador-de-contratos .art {
+  background: radial-gradient(ellipse at bottom, #685646, #292125);
+}
+.item {
+  align-self: start;
+}
+.item small {
+  line-height: 1.6;
+  letter-spacing: 1px;
+}

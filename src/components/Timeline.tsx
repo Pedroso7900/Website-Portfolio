@@ -88,6 +88,11 @@ function Moment({ entry, t, projects, gh }: Props & { entry: Entry }) {
             <div className="story">
               <h3>{entry.title}</h3>
               <p>{entry.text}</p>
+              <div className="skills">
+                {entry.tags.map((tag) => (
+                  <span key={tag}>{tag}</span>
+                ))}
+              </div>
               {entry.challenge && (
                 <>
                   <b>{t("Desafio", "Challenge")}</b>

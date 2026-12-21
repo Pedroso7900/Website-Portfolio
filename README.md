@@ -50,13 +50,14 @@ Em `getProjects`, duplique um item dentro da lista. Mantenha a ordem dos campos 
 
 ### Registrar uma experiência
 
-Os anos de 2022 a 2025 são ilustrativos. Os cartões aparecem na ordem escrita em `timeline.ts`. Substitua as datas e os textos de exemplo antes de divulgar o site. Use `work`, `study`, `course` ou `project`. Para incluir uma imagem, salve-a em `src/assets` e importe-a no início do arquivo com `import foto from "../assets/equipe.jpg"`. Depois acrescente um objeto à lista.
+Os cartões aparecem na ordem escrita em `timeline.ts`. As tags aparecem no verso de cada cartão. Use `work`, `study`, `course` ou `project`. Para incluir uma imagem, salve-a em `src/assets` e importe-a no início do arquivo com `import foto from "../assets/equipe.jpg"`. Depois acrescente um objeto à lista.
 
 ```ts
 {
   date: "2025",
   type: "work",
   title: "Nome da empresa",
+  tags: ["Python", "Excel"],
   text: t("Meu papel", "My role"),
   challenge: t("O desafio", "The challenge"),
   solution: t("O resultado", "The outcome"),
