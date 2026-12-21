@@ -428,108 +428,6 @@ dialog::backdrop {
   border-right: 2px solid;
   padding-right: 3px;
 }
-.timeline {
-  list-style: none;
-  padding: 0;
-  margin: 40px 0 0;
-}
-.timeline li {
-  display: grid;
-  grid-template-columns: 150px 1fr;
-  position: relative;
-  padding-bottom: 18px;
-}
-.timeline li > span {
-  color: #a4abb4;
-  font: 14px monospace;
-  padding-top: 38px;
-}
-.timeline li:before,
-.timeline li:after {
-  content: "";
-  position: absolute;
-  left: 114px;
-  top: 45px;
-  height: 100%;
-  width: 1px;
-  background: #ffffff30;
-}
-.timeline li:last-child:before {
-  display: none;
-}
-.timeline li:after {
-  width: 9px;
-  height: 9px;
-  margin: -4px;
-  border-radius: 50%;
-  background: #a5e2cc;
-  box-shadow: 0 0 14px #95ffb470;
-}
-details {
-  border-radius: 21px;
-  border: 1px solid #ffffff1c;
-  background: #111215;
-  transition: border-color 0.3s;
-}
-details:hover,
-details[open] {
-  border-color: #a5e2cc55;
-  background:
-    radial-gradient(
-      320px circle at var(--x, 0px) var(--y, 0px),
-      #a5e2cc12,
-      transparent
-    ),
-    #111215;
-}
-summary {
-  cursor: pointer;
-  list-style: none;
-  display: flex;
-  align-items: center;
-  gap: 22px;
-  padding: 22px 28px;
-  font-size: 21px;
-  letter-spacing: -0.5px;
-}
-summary::-webkit-details-marker {
-  display: none;
-}
-summary small {
-  font-size: 11px;
-  text-transform: uppercase;
-  margin-bottom: 6px;
-}
-summary svg {
-  flex-shrink: 0;
-  color: #c1c7ce;
-}
-summary svg:last-child {
-  margin-left: auto;
-  transition: transform 0.25s;
-}
-details[open] summary svg:last-child {
-  transform: rotate(45deg);
-}
-.story {
-  padding: 0 7% 22px 74px;
-  animation: enter 0.35s;
-}
-.story img {
-  width: 100%;
-  max-height: 300px;
-  object-fit: cover;
-  border-radius: 13px;
-}
-.story p {
-  margin: 5px 0 18px;
-  max-width: 650px;
-}
-.links {
-  display: flex;
-  gap: 25px;
-  color: #a5e2cc;
-}
 footer {
   position: relative;
   isolation: isolate;
@@ -569,26 +467,6 @@ body:has(dialog[open]) {
   overflow: hidden;
 }
 @media (max-width: 760px) {
-  .timeline li {
-    grid-template-columns: 1fr;
-    padding-left: 25px;
-  }
-  .timeline li > span {
-    padding: 0 0 12px;
-  }
-  .timeline li:before,
-  .timeline li:after {
-    left: 5px;
-    top: 8px;
-  }
-  summary {
-    padding: 18px 14px;
-    gap: 12px;
-    font-size: 17px;
-  }
-  .story {
-    padding: 0 16px 16px;
-  }
   footer .actions {
     gap: 7px;
   }

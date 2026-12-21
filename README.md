@@ -23,7 +23,7 @@ Abra o endereço local indicado pelo Vite. Para validar o TypeScript e gerar a v
 | `src/data/timeline.ts` | Datas, textos, fotos e vínculos da trajetória |
 | `src/data/projects.ts` | Projetos e descrições nos dois idiomas |
 | `src/assets/gabriel.png` | Retrato provisório em proporção 4:5 |
-| `src/components/Timeline.tsx` | Cartões expansíveis e ícones |
+| `src/components/Timeline.tsx` | Cartões de dupla face e capas geométricas |
 | `src/components/Greeting.tsx` | Sequência de digitação e correção |
 | `src/components/bits/` | Componentes do React Bits e seus estilos |
 | `src/styles/site.css` | Layout responsivo, cores e animações |
@@ -46,7 +46,7 @@ Em `getProjects`, duplique um item dentro da lista. Mantenha a ordem dos campos 
 
 ### Registrar uma experiência
 
-Os cartões aparecem na ordem escrita em `timeline.ts`. Substitua as datas e os textos de exemplo antes de divulgar o site. Use `work`, `study`, `course` ou `project`. Para incluir uma imagem, salve-a em `src/assets` e importe-a no início do arquivo com `import foto from "../assets/equipe.jpg"`. Depois acrescente um objeto à lista.
+Os anos de 2022 a 2025 são ilustrativos. Os cartões aparecem na ordem escrita em `timeline.ts`. Substitua as datas e os textos de exemplo antes de divulgar o site. Use `work`, `study`, `course` ou `project`. Para incluir uma imagem, salve-a em `src/assets` e importe-a no início do arquivo com `import foto from "../assets/equipe.jpg"`. Depois acrescente um objeto à lista.
 
 ```ts
 {
@@ -61,13 +61,13 @@ Os cartões aparecem na ordem escrita em `timeline.ts`. Substitua as datas e os 
 },
 ```
 
-Os quatro últimos campos são opcionais. O campo `project` gera os links para o cartão e o GitHub quando corresponde ao segundo campo de um projeto cadastrado. Use apenas informações e materiais autorizados para divulgação.
+Os quatro últimos campos são opcionais. Sem `image`, o cartão exibe uma ilustração geométrica da categoria. Clique, arraste ou use Enter para virar o cartão. O arquivo `src/styles/timeline.css` controla a linha central e a disposição no celular. O campo `project` gera os links para o cartão e o GitHub quando corresponde ao segundo campo de um projeto cadastrado. Use apenas informações e materiais autorizados para divulgação.
 
 ## Ferramentas e desenvolvimento
 
 - React 19 e TypeScript organizam componentes, eventos e conteúdo. Vite e vite-plugin-singlefile geram o HTML.
 - CSS convencional, sem Tailwind. Geist Variable, Lucide React e flag-icons fornecem tipografia, ícones e bandeiras.
-- [React Bits](https://reactbits.dev/) fornece Silk, Profile Card e Gradient ASCII. O cartão recebeu ajustes na moldura, no reflexo e no rodapé. Consulte [a licença dos componentes](ReactBits-LICENSE).
+- [React Bits](https://reactbits.dev/) fornece Silk, Profile Card, Flip Card (com Motion) e Gradient ASCII. O cartão recebeu ajustes na moldura, no reflexo e no rodapé. Consulte [a licença dos componentes](ReactBits-LICENSE).
 - [Lenis](https://lenis.darkroom.engineering/) suaviza a roda do mouse e a navegação por âncoras. O toque permanece nativo. A preferência por movimento reduzido desativa a suavização, a digitação e o fundo ASCII.
 - O Codex atuou como agente de desenvolvimento na implementação, adaptação dos componentes, organização do código e testes no Chromium, com direção visual de Gabriel Pedroso. O retrato provisório foi recriado com IA a partir da referência enviada.
 

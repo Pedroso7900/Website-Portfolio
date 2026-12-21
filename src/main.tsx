@@ -174,7 +174,7 @@ function App() {
                 </button>
               ))}
             </div>
-            <a href={gh}>
+            <a target="_blank" rel="noopener noreferrer" href={gh}>
               <Git /> GitHub <ArrowUpRight size={16} />
             </a>
             <button
@@ -214,7 +214,13 @@ function App() {
               </a>
             </div>
           </div>
-          <a className="portrait" href={gh} aria-label="GitHub Pedroso7900">
+          <a
+            className="portrait"
+            target="_blank"
+            rel="noopener noreferrer"
+            href={gh}
+            aria-label="GitHub Pedroso7900"
+          >
             <ProfileCard
               name=""
               title=""
@@ -233,7 +239,11 @@ function App() {
         <section id="projetos">
           <div className="row">
             <h2>{t("Projetos em destaque", "Featured projects")}</h2>
-            <a href={gh + "?tab=repositories"}>
+            <a
+              target="_blank"
+              rel="noopener noreferrer"
+              href={gh + "?tab=repositories"}
+            >
               {t("Todos no GitHub", "All on GitHub")} <ArrowUpRight size={17} />
             </a>
           </div>
@@ -279,10 +289,10 @@ function App() {
           <small>GP / {labels[3].toUpperCase()}</small>
           <h2>{t("Vamos conversar?", "Let’s talk.")}</h2>
           <div className="actions">
-            <a href={mail}>
+            <a target="_blank" rel="noopener noreferrer" href={mail}>
               <Mail size={18} /> E-mail
             </a>
-            <a href={gh}>
+            <a target="_blank" rel="noopener noreferrer" href={gh}>
               <Git /> GitHub
             </a>
             <a href="#inicio" aria-label={labels[0]}>
@@ -306,7 +316,11 @@ function App() {
           </button>
         </div>
         <p>{projects[project][4]}</p>
-        <a href={gh + "/" + projects[project][1]}>
+        <a
+          target="_blank"
+          rel="noopener noreferrer"
+          href={gh + "/" + projects[project][1]}
+        >
           {t("Ver código no GitHub", "View code on GitHub")}
           <ArrowUpRight />
         </a>

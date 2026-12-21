@@ -9,10 +9,10 @@ type Entry = {
   project?: string;
 };
 export function timeline(t: (pt: string, en: string) => string): Entry[] {
-  const date = t("A definir", "TBD");
+  // Anos ilustrativos. Substitua pelos períodos reais.
   return [
     {
-      date,
+      date: "2025",
       type: "work",
       title: "Volvo",
       text: t(
@@ -29,7 +29,7 @@ export function timeline(t: (pt: string, en: string) => string): Entry[] {
       ),
     },
     {
-      date,
+      date: "2024",
       type: "project",
       title: "BetterMacro",
       project: "Better-Macro",
@@ -47,7 +47,7 @@ export function timeline(t: (pt: string, en: string) => string): Entry[] {
       ),
     },
     {
-      date,
+      date: "2023",
       type: "course",
       title: t(
         "Automação · Hashtag Treinamentos",
@@ -59,7 +59,7 @@ export function timeline(t: (pt: string, en: string) => string): Entry[] {
       ),
     },
     {
-      date,
+      date: "2022",
       type: "study",
       title: t("Projeto de startup na faculdade", "University startup project"),
       text: t(
