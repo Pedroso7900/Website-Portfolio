@@ -15,6 +15,10 @@ npm run dev
 
 Abra o endereço local indicado pelo Vite. Para validar o TypeScript e gerar a versão final, execute `npm run build`. O arquivo `dist/index.html` inclui os recursos da página e pode ser aberto diretamente. Edite os arquivos em `src`, pois o build recria a pasta `dist`.
 
+## Atualizar o currículo
+
+Substitua `src/assets/curriculo.pdf` pelo PDF definitivo, mantendo o nome. Os botões do cartão e do rodapé usam o mesmo arquivo nos dois idiomas. O build incorpora o PDF ao HTML. Para atualizar o site publicado, gere e publique o novo build. O arquivo atual é provisório.
+
 ## Guia de edição
 
 | Arquivo | O que alterar |

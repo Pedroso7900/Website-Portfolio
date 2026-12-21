@@ -479,3 +479,34 @@ body:has(dialog[open]) {
     scroll-padding-top: 90px;
   }
 }
+.profile-link {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  z-index: 1;
+}
+.portrait .resume {
+  position: relative;
+  z-index: 2;
+  align-self: flex-start;
+  padding: 6px 0;
+  gap: 6px;
+  font-size: 13px;
+  color: #a5e2cc;
+}
+.portrait .resume:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+footer .actions {
+  flex-wrap: wrap;
+}
+@media (max-width: 540px) {
+  footer .actions {
+    max-width: 260px;
+    margin-inline: auto;
+  }
+  .profile-card__footer:after {
+    width: 44px;
+  }
+}

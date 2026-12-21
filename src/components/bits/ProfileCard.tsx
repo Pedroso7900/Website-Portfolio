@@ -12,6 +12,8 @@ interface ProfileCardProps {
   miniAvatarUrl?: string;
   name?: string;
   title?: string;
+  profileUrl?: string;
+  resume?: React.ReactNode;
   handle?: string;
   status?: string;
   statusColor?: string;
@@ -108,6 +110,8 @@ const ProfileCard = ({
   miniAvatarUrl,
   name = 'Javi A. Torres',
   title = 'Software Engineer',
+  profileUrl,
+  resume,
   handle = 'javicodes',
   status = 'Online',
   statusColor = '#22c55e',
@@ -374,6 +378,7 @@ const ProfileCard = ({
 
         {showUserInfo && (
           <div className="profile-card__footer">
+            {profileUrl && <a className="profile-link" href={profileUrl} target="_blank" rel="noopener noreferrer" aria-label={`GitHub @${handle}`} />}
             {miniAvatarUrl && (
               <span className="profile-card__avatar">
                 <img src={miniAvatarUrl} alt="" loading="lazy" draggable={false} />
@@ -381,6 +386,7 @@ const ProfileCard = ({
             )}
             <div className="profile-card__meta">
               {handle && <span className="profile-card__handle">@{handle}</span>}
+              {resume}
               {status && <span className="profile-card__status">{status}</span>}
             </div>
             {contactText && (

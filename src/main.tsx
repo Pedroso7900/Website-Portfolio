@@ -9,6 +9,7 @@ import { useState, useEffect, useRef } from "react";
 import {
   ArrowUpRight,
   ArrowDown,
+  Download,
   Mail,
   ArrowUp,
   Menu,
@@ -18,6 +19,7 @@ import {
 import "@fontsource-variable/geist";
 import Silk from "./components/bits/Silk";
 import ProfileCard from "./components/bits/ProfileCard";
+import resumeUrl from "./assets/curriculo.pdf";
 import photo from "./assets/gabriel.png";
 import br from "flag-icons/flags/4x3/br.svg";
 import us from "flag-icons/flags/4x3/us.svg";
@@ -77,6 +79,11 @@ function App() {
   const [project, choose] = useState(0);
   const dialog = useRef<HTMLDialogElement>(null);
   const t = (a, b) => (en ? b : a);
+  const resume = (
+    <a className="resume" href={resumeUrl} download="Gabriel-Pedroso-CV.pdf">
+      <Download size={16} /> {t("Baixar currículo", "Download CV")}
+    </a>
+  );
   const labels = [
     t("Início", "Home"),
     t("Projetos", "Projects"),
@@ -214,14 +221,10 @@ function App() {
               </a>
             </div>
           </div>
-          <a
-            className="portrait"
-            target="_blank"
-            rel="noopener noreferrer"
-            href={gh}
-            aria-label="GitHub Pedroso7900"
-          >
+          <div className="portrait">
             <ProfileCard
+              profileUrl={gh}
+              resume={resume}
               name=""
               title=""
               avatarUrl={photo}
@@ -234,7 +237,7 @@ function App() {
               enableTilt={!reduced}
               intro={!reduced}
             />
-          </a>
+          </div>
         </section>
         <section id="projetos">
           <div className="row">
@@ -295,6 +298,7 @@ function App() {
             <a target="_blank" rel="noopener noreferrer" href={gh}>
               <Git /> GitHub
             </a>
+            {resume}
             <a href="#inicio" aria-label={labels[0]}>
               <ArrowUp />
             </a>
